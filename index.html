@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore Pakistan - travel and tours website. Home.">
+    <title>Home | Explore Pakistan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="topbar d-none d-md-block">
+        <div class="container d-flex justify-content-between align-items-center">
+          <span><i class="bi bi-telephone-fill"></i> +92 300 0000000 <span class="sep">|</span> <i class="bi bi-envelope-fill"></i> hello@explorepakistan.example</span>
+          <span><i class="bi bi-shield-check"></i> Free cancellation up to 7 days <span class="sep">|</span> <i class="bi bi-globe2"></i> English &middot; PKR</span>
+        </div>
+      </div>
+      <nav class="navbar navbar-expand-lg sticky-top site-nav" data-bs-theme="dark" aria-label="Main navigation">
+        <div class="container">
+          <a class="navbar-brand brand" href="index.html"><i class="bi bi-compass-fill"></i> Explore<span>Pakistan</span></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mainMenu">
+            <ul class="navbar-nav ms-auto">
+  <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Home</a></li>
+  <li class="nav-item"><a class="nav-link" href="media.html">Media &amp; Info</a></li>
+  <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+  <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+  <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+  <li class="nav-item"><a class="nav-link btn-nav-cta" href="register.html">Book Now</a></li>
+</ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" id="top">
+        <div class="container">
+          <p class="eyebrow"><span class="dot"></span> Pakistan Tours &amp; Travel Agency</p>
+          <h1>Discover the Beauty of <span class="highlight">Pakistan</span></h1>
+          <p class="hero-text">From the snow-capped peaks of Hunza to the golden dunes of Sindh, we design <strong>safe</strong>, <em>unforgettable</em> and affordable trips across every province.</p>
+          <ul class="hero-points list-unstyled">
+            <li><i class="bi bi-check-circle-fill"></i> Free cancellation up to 7 days</li>
+            <li><i class="bi bi-check-circle-fill"></i> Verified local guides</li>
+            <li><i class="bi bi-check-circle-fill"></i> Best price promise</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="search-wrap" aria-label="Search tours">
+        <div class="container">
+          <form class="search-card" action="services.html" method="get">
+            <div class="row g-3 align-items-end">
+              <div class="col-lg-3 col-md-6">
+                <label for="sDest">Destination</label>
+                <select id="sDest" name="destination" class="form-select">
+                  <option>Hunza &amp; Gilgit-Baltistan</option>
+                  <option>Neelum Valley, Kashmir</option>
+                  <option>Lahore, Punjab</option>
+                  <option>Mohenjo-daro, Sindh</option>
+                  <option>Swat &amp; Kalam, KPK</option>
+                  <option>Hingol, Balochistan</option>
+                </select>
+              </div>
+              <div class="col-lg-3 col-md-6">
+                <label for="sDate">Travel date</label>
+                <input type="date" id="sDate" name="date" class="form-control">
+              </div>
+              <div class="col-lg-3 col-md-6">
+                <label for="sPeople">Travellers</label>
+                <select id="sPeople" name="people" class="form-select">
+                  <option>1 traveller</option>
+                  <option selected>2 travellers</option>
+                  <option>3 to 5 travellers</option>
+                  <option>6+ travellers</option>
+                </select>
+              </div>
+              <div class="col-lg-3 col-md-6">
+                <button type="submit" class="btn btn-brand w-100"><i class="bi bi-search"></i> Search Tours</button>
+              </div>
+            </div>
+            <p class="popular">Popular: <a href="services.html">Hunza</a> <a href="services.html">Skardu</a> <a href="services.html">Swat</a> <a href="services.html">Lahore</a> <a href="services.html">Neelum</a></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="trust-bar">
+        <div class="container">
+          <ul class="trust-list">
+            <li><i class="bi bi-star-fill"></i><span><strong>4.9 / 5</strong> average rating</span></li>
+            <li><i class="bi bi-emoji-smile"></i><span><strong>5,000+</strong> happy travellers</span></li>
+            <li><i class="bi bi-lock"></i><span><strong>Secure</strong> booking</span></li>
+            <li><i class="bi bi-headset"></i><span><strong>24/7</strong> local support</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="categories">
+        <div class="container">
+          <h2 class="section-title text-center">Find Your Kind of <span class="highlight">Trip</span></h2>
+          <p class="section-sub text-center">Browse by travel style.</p>
+          <div class="row g-3 justify-content-center">
+            <div class="col-6 col-md-4 col-lg-2">
+              <a class="cat-tile" href="services.html"><i class="bi bi-tree"></i><span>Mountains</span></a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <a class="cat-tile" href="services.html"><i class="bi bi-bank"></i><span>Culture</span></a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <a class="cat-tile" href="services.html"><i class="bi bi-water"></i><span>Beaches</span></a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <a class="cat-tile" href="services.html"><i class="bi bi-compass"></i><span>Adventure</span></a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <a class="cat-tile" href="services.html"><i class="bi bi-people"></i><span>Family</span></a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <a class="cat-tile" href="services.html"><i class="bi bi-heart"></i><span>Honeymoon</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="destinations">
+        <div class="container">
+          <h2 class="section-title text-center">Top <span class="highlight">Destinations</span></h2>
+          <p class="section-sub text-center">One country, six unforgettable regions.</p>
+          <div class="row g-3">
+            <div class="col-lg-6">
+              <a class="dest-tile tall" href="services.html">
+                  <img src="images/1.png" alt="Hunza and Gilgit-Baltistan">
+                  <span class="tile-text"><strong>Hunza &amp; Gilgit-Baltistan</strong><small>12 tours</small></span>
+                </a>
+            </div>
+            <div class="col-lg-6">
+              <div class="row g-3">
+              <div class="col-6">
+                <a class="dest-tile" href="services.html">
+                  <img src="images/2.jpeg" alt="Neelum Valley">
+                  <span class="tile-text"><strong>Neelum Valley</strong><small>10 tours</small></span>
+                </a>
+              </div>
+              <div class="col-6">
+                <a class="dest-tile" href="services.html">
+                  <img src="images/3.jpg" alt="Lahore">
+                  <span class="tile-text"><strong>Lahore</strong><small>8 tours</small></span>
+                </a>
+              </div>
+              <div class="col-6">
+                <a class="dest-tile" href="services.html">
+                  <img src="images/4.jpg" alt="Mohenjo-daro">
+                  <span class="tile-text"><strong>Mohenjo-daro</strong><small>6 tours</small></span>
+                </a>
+              </div>
+              <div class="col-6">
+                <a class="dest-tile" href="services.html">
+                  <img src="images/6.jpg" alt="Hingol">
+                  <span class="tile-text"><strong>Hingol</strong><small>5 tours</small></span>
+                </a>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="tours">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Best-Selling <span class="highlight">Tours</span></h2>
+              <p>Hand-picked trips loved by our travellers.</p>
+            </div>
+            <a class="btn btn-outline-brand" href="services.html">See all tours</a>
+          </div>
+          <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            <div class="col">
+              <article class="tour-card h-100">
+                <div class="tour-media">
+                  <img src="images/1.png" alt="Hunza and Skardu Expeditions">
+                  <span class="badge-top">Best Seller</span>
+                  <button type="button" class="wish" aria-label="Save to wishlist"><i class="bi bi-heart"></i></button>
+                </div>
+                <div class="tour-body">
+                  <div class="tour-meta"><span><i class="bi bi-clock"></i> 7 days</span><span><i class="bi bi-people"></i> Max 12</span></div>
+                  <h3>Hunza &amp; Skardu Expeditions</h3>
+                  <p class="rating"><span class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span> <strong>4.9</strong> <small>(312 reviews)</small></p>
+                  <div class="tour-foot">
+                    <p class="tour-price"><small>From</small> PKR 45,000 <small>/ person</small></p>
+                    <a class="btn btn-brand btn-sm" href="services.html">View tour</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="tour-card h-100">
+                <div class="tour-media">
+                  <img src="images/2.jpeg" alt="Neelum Valley Retreat">
+                  <span class="badge-top">Top Rated</span>
+                  <button type="button" class="wish" aria-label="Save to wishlist"><i class="bi bi-heart"></i></button>
+                </div>
+                <div class="tour-body">
+                  <div class="tour-meta"><span><i class="bi bi-clock"></i> 5 days</span><span><i class="bi bi-people"></i> Max 10</span></div>
+                  <h3>Neelum Valley Retreat</h3>
+                  <p class="rating"><span class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span> <strong>4.8</strong> <small>(241 reviews)</small></p>
+                  <div class="tour-foot">
+                    <p class="tour-price"><small>From</small> PKR 32,000 <small>/ person</small></p>
+                    <a class="btn btn-brand btn-sm" href="services.html">View tour</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="tour-card h-100">
+                <div class="tour-media">
+                  <img src="images/5.jpg" alt="Swat and Kalam Escapes">
+                  <span class="badge-top">Popular</span>
+                  <button type="button" class="wish" aria-label="Save to wishlist"><i class="bi bi-heart"></i></button>
+                </div>
+                <div class="tour-body">
+                  <div class="tour-meta"><span><i class="bi bi-clock"></i> 6 days</span><span><i class="bi bi-people"></i> Max 14</span></div>
+                  <h3>Swat &amp; Kalam Escapes</h3>
+                  <p class="rating"><span class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span> <strong>4.8</strong> <small>(198 reviews)</small></p>
+                  <div class="tour-foot">
+                    <p class="tour-price"><small>From</small> PKR 38,000 <small>/ person</small></p>
+                    <a class="btn btn-brand btn-sm" href="services.html">View tour</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-dark" id="why">
+        <div class="container">
+          <h2 class="section-title text-center">Why Book With <span class="highlight">Explore Pakistan</span></h2>
+          <p class="section-sub text-center">Travel with confidence.</p>
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+              <div class="why-item"><i class="bi bi-shield-check"></i><h3>Safe &amp; Verified</h3><p>Licensed guides, vetted hotels and 24/7 support on every tour.</p></div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="why-item"><i class="bi bi-cash-coin"></i><h3>Best Price Promise</h3><p>Transparent pricing with no hidden fees. Free cancellation up to 7 days.</p></div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="why-item"><i class="bi bi-geo-alt"></i><h3>Local Experts</h3><p>Born-and-raised guides who take you beyond the tourist trail.</p></div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="why-item"><i class="bi bi-stars"></i><h3>Tailor-made Trips</h3><p>Every itinerary is built around your pace, budget and interests.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+              <img class="about-img img-fluid" src="images/3.jpg" alt="Badshahi Mosque in Lahore at sunset">
+            </div>
+            <div class="col-lg-6">
+              <h2>Travel That <span class="highlight">Gives Back</span></h2>
+              <p>Pakistan is home to five of the world&rsquo;s fourteen eight-thousanders, ancient civilisations and some of the warmest hospitality on Earth. Our guides help you see <mark>the real country</mark>, not just the brochure.</p>
+              <h3>Small groups, big memories</h3>
+              <p>We keep groups small and work with family-run stays, so your trip supports <em>local communities</em> directly.</p>
+              <a class="btn btn-brand" href="contact.html">Talk to a Trip Planner</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="reviews">
+        <div class="container">
+          <h2 class="section-title text-center">What Travellers <span class="highlight">Say</span></h2>
+          <div id="reviewCarousel" class="carousel slide review-carousel" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+            <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Review 1"></button>
+            <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="1" aria-label="Review 2"></button>
+            <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="2" aria-label="Review 3"></button>
+            </div>
+            <div class="carousel-inner">
+            <div class="carousel-item active">
+              <figure class="review-card">
+                <p class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></p>
+                <blockquote>&ldquo;Everything was flawless. Our guide knew every story behind every fort, and the hotels were beautiful. Already planning our next trip.&rdquo;</blockquote>
+                <figcaption><span class="avatar">A</span><span><strong>Ayesha K.</strong><small>Lahore &middot; Hunza Expedition</small></span></figcaption>
+              </figure>
+            </div>
+            <div class="carousel-item">
+              <figure class="review-card">
+                <p class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></p>
+                <blockquote>&ldquo;I was nervous travelling to Pakistan for the first time. The team made it effortless and the hospitality was beyond anything I expected.&rdquo;</blockquote>
+                <figcaption><span class="avatar">D</span><span><strong>Daniel R.</strong><small>United Kingdom &middot; Neelum Valley Retreat</small></span></figcaption>
+              </figure>
+            </div>
+            <div class="carousel-item">
+              <figure class="review-card">
+                <p class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></p>
+                <blockquote>&ldquo;Great organisation, fair prices and amazing views. The coastal highway drive was the highlight of my year.&rdquo;</blockquote>
+                <figcaption><span class="avatar">H</span><span><strong>Hamza S.</strong><small>Karachi &middot; Balochistan Coastal Drive</small></span></figcaption>
+              </figure>
+            </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="explore-links">
+        <div class="container">
+          <h2 class="section-title text-center">Explore the <span class="highlight">Website</span></h2>
+          <div class="row g-3 justify-content-center">
+            <div class="col-6 col-md-4 col-lg-2">
+              <a class="link-tile" href="media.html"><i class="bi bi-images"></i><span>Media &amp; Info</span></a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <a class="link-tile" href="register.html"><i class="bi bi-pencil-square"></i><span>Register</span></a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <a class="link-tile" href="services.html"><i class="bi bi-briefcase"></i><span>Services</span></a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <a class="link-tile" href="portfolio.html"><i class="bi bi-grid-3x3-gap"></i><span>Portfolio</span></a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <a class="link-tile" href="contact.html"><i class="bi bi-envelope-paper"></i><span>Contact</span></a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <a class="link-tile" href="#top"><i class="bi bi-arrow-up-circle"></i><span>Back to top</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <section class="newsletter" aria-labelledby="nlTitle">
+      <div class="container">
+        <div class="row align-items-center gy-3">
+          <div class="col-lg-6">
+            <h3 id="nlTitle">Get travel deals in your inbox</h3>
+            <p>Seasonal offers, hidden gems and trip ideas. No spam, unsubscribe any time.</p>
+          </div>
+          <div class="col-lg-6">
+            <form class="newsletter-form" action="#" method="post">
+              <label class="visually-hidden" for="nlEmail">Email address</label>
+              <input type="email" id="nlEmail" name="nlEmail" placeholder="Enter your email" required>
+              <button type="submit" class="btn btn-brand">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-4 col-md-6">
+            <h5>Explore Pakistan</h5>
+            <p>Handcrafted tours across all six regions of Pakistan, led by verified local guides since 2014.</p>
+            <div class="footer-social">
+              <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+              <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-6 col-6">
+            <h6>Destinations</h6>
+            <ul class="list-unstyled">
+              <li><a href="services.html">Hunza &amp; Gilgit-Baltistan</a></li>
+              <li><a href="services.html">Neelum Valley, Kashmir</a></li>
+              <li><a href="services.html">Lahore &amp; Punjab</a></li>
+              <li><a href="services.html">Mohenjo-daro, Sindh</a></li>
+              <li><a href="services.html">Swat &amp; Kalam</a></li>
+              <li><a href="services.html">Hingol, Balochistan</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-2 col-md-6 col-6">
+            <h6>Pages</h6>
+            <ul class="list-unstyled">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="media.html">Media &amp; Info</a></li>
+              <li><a href="register.html">Register</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="portfolio.html">Portfolio</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <h6>Contact</h6>
+            <p><i class="bi bi-geo-alt"></i> Johar Town, Lahore<br><i class="bi bi-telephone"></i> +92 300 0000000<br><i class="bi bi-envelope"></i> hello@explorepakistan.example</p>
+            <p class="payments" aria-label="Accepted payments"><i class="bi bi-credit-card-2-front"></i><i class="bi bi-bank"></i><i class="bi bi-wallet2"></i><i class="bi bi-phone"></i></p>
+          </div>
+        </div>
+        <p class="copyright">&copy; 2026 Explore Pakistan</p>
+      </div>
+    </footer>
+    <button type="button" class="theme-toggle"
+id="themeToggle" aria-label="Toggle dark mode">
+<i class="bi bi-moon-stars-fill"></i>
+</button>
+
+<button type="button" class="to-top"
+id="toTop" aria-label="Back to top">
+<i class="bi bi-arrow-up"></i>
+</button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="js/script.js"></script>
+  </body>
+</html>
